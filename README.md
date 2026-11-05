@@ -12,7 +12,7 @@ Actively looking for internships and junior developer positions where I can cont
 Let's connect! 🚀
 </p>
 <p align="center">
-  <a href="https://t.me/cynicznykot"><img src="https://img.icons8.com/color/48/000000/telegram-app--v1.png" alt="Telegram" style="margin:0 10px;"></a>
+  <a href="https://t.me/reflection_code404"><img src="https://img.icons8.com/color/48/000000/telegram-app--v1.png" alt="Telegram" style="margin:0 10px;"></a>
   <a href="https://www.linkedin.com/in/gleb-krotov-5382b03b6/"><img src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn" style="margin:0 10px;"></a>
 </p>
 
