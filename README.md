@@ -55,50 +55,41 @@ Let's connect! 🚀
 </p>
 
 ---
-
 ## 📂 Projects
 
-### 🔐 Password Generator
-> `Python` · `Tkinter`  
-> Secure password generator with GUI. Customizable length and character sets.  
-> *Status: Core logic ready, UI in progress.*  
-> [Repository →](https://github.com/cynicznykot/the-password-generator)
-
----
-
-### 🐴 Hungry Horses Eat Again
-> `Python` · `Pygame`  
-> 2D arcade game with sprite animation, collision detection, and score system.  
-> *Status: Active development — adding levels, sound, and mechanics.*  
-> [Repository →](https://github.com/cynicznykot/hungry-horses-eat-again)
-
----
-
-### 🐉 D&D Name Generator API
-> `FastAPI` · `REST` · `JSON`  
-> Bilingual (RU/EN) microservice for generating D&D character names.  
-> *Features: 10 races · Auto language detection · Ready-to-use examples*  
+### Backend
+#### 🐉 D&D Name Generator API
+> `FastAPI` · `REST` · `JSON`
+> Bilingual (RU/EN) microservice for generating D&D character names.
+> *Features: 10 races · Auto language detection · Ready-to-use examples*
+> *Learned: REST design, Pydantic validation, async endpoints, OpenAPI docs*
 > [Repository →](https://github.com/cynicznykot/dnd-name-generator-json)
 
+### Learning / Playground
+#### 🔐 Password Generator
+> `Python` · `Tkinter`
+> Secure password generator with GUI. Customizable length and character sets.
+> *Status: Core logic ready, UI in progress.*
+> [Repository →](...)
+
+#### 🐴 Hungry Horses Eat Again
+> `Python` · `Pygame`
+> 2D arcade game with sprite animation, collision detection, and score system.
+> *Status: Active development — adding levels, sound, and mechanics.*
+> [Repository →](...)
+
 ---
 
-### 🧠 [More projects on my GitHub →](https://github.com/cynicznykot?tab=repositories)
-
----
-  
-## 🚀 What's next?
-
-I have many ideas — from small utility scripts to larger, more ambitious projects. My approach is simple: learn by building, one step at a time. I don't wait for the perfect moment or the perfect skill set. I just start, figure things out along the way, and keep improving.
-
-Every project, no matter how small, teaches me something new. And as I grow, so do the projects I take on.
+## 🚀 What's next
 
 **Current focus:**
-- 🤖 Building a Telegram bot with aiogram (async Python)
-- 🎮 Continuing development of Hungry Horses Eat Again — adding new levels, sound, and score system
-- 🐍 Deepening my knowledge of Django and FastAPI for backend development
-- 🐳 Learning Docker to containerize my projects
+- 🤖 Telegram bot with aiogram (async Python)
+- 🎮 Hungry Horses Eat Again — new levels, sound, score system
+- 🐍 Django & FastAPI — deepening backend skills
+- 🐳 Docker — containerizing my projects
 
-So stay tuned — there's more to come. ☕
+**Planned:** more backend projects (auth, REST APIs, PostgreSQL).  
+*Learn by building — one commit at a time.*
 
 ---
 
